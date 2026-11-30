@@ -22,9 +22,9 @@ I like taking data from its source (APIs, databases, files) all the way to a tes
 | Project | Stack | Status |
 | --- | --- | --- |
 | [French fuel prices: from open data API to Power BI](https://github.com/Furkan-Mtl/fuel-prices-france) | Python, PostgreSQL, dbt, FastAPI, pytest, GitHub Actions, Docker, Power BI | ✅ Personal project |
+| [Sales performance dashboard](https://github.com/Furkan-Mtl/sales-performance-dashboard) | Power BI, DAX, Power Query, Python | ✅ Personal project |
 | [French high-speed train (TGV) punctuality](https://github.com/Furkan-Mtl/tgv-punctuality-france) | Python (Pandas), Excel | ✅ Personal project |
 | [FIFA World Cup: historical analysis](https://github.com/Furkan-Mtl/world-cup-analysis) | Dataiku, MySQL, Grafana | ✅ University team project |
-| [Sales performance dashboard](https://github.com/Furkan-Mtl/sales-performance-dashboard) | Power BI, DAX, Power Query, Python | ✅ Personal project |
 
 ### Languages
 
